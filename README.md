@@ -14,15 +14,15 @@ x install LocalAI
 
 ## Code insight
 
-Total: **2,348,835** lines of code across **9321** files in the top 5 languages.
+Total: **2,350,674** lines of code across **9322** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 1,303,610 | 144,051 | 112,166 | 6263 |
-| Yaml | 324,947 | 1,650 | 1,679 | 183 |
-| Json | 308,779 | 0 | 2 | 717 |
-| JavaScript | 157,038 | 19,323 | 16,628 | 1444 |
-| Jsx | 95,019 | 10,079 | 5,937 | 714 |
+| Go | 1,303,642 | 144,053 | 112,168 | 6263 |
+| Yaml | 326,211 | 1,650 | 1,679 | 183 |
+| Json | 308,826 | 0 | 2 | 717 |
+| JavaScript | 157,293 | 19,332 | 16,639 | 1445 |
+| Jsx | 95,180 | 10,086 | 5,944 | 714 |
 
 ## Source
 
@@ -33,27 +33,27 @@ Total: **2,348,835** lines of code across **9321** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v5.1.0` (2026-11-29)
-- **Last commit**: 2026-11-28
-- **Assets in release**: 25
+- **Last commit**: 2026-11-30
+- **Assets in release**: 27
 
 ## Popularity
 
-- **Stars**: 50,607 · **Forks**: 4,658 · **Open issues**: 1,724 · **Contributors**: 294
+- **Stars**: 50,624 · **Forks**: 4,664 · **Open issues**: 1,728 · **Contributors**: 294
 
 ## Totals (cumulative)
 
-- **Releases**: 143 · **Merged PRs**: 4707 · **Open PRs**: 105 · **Closed issues**: 1603 · **Open issues**: 121 · **Commits**: 11115
+- **Releases**: 143 · **Merged PRs**: 4726 · **Open PRs**: 104 · **Closed issues**: 1603 · **Open issues**: 125 · **Commits**: 11134
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 3 | 260 | 82 | 34 | 44 | 1954 |
-| last60d | 2026-09-30 | 6 | 391 | 95 | 56 | 68 | 3124 |
-| 90d | 2026-08-31 | 7 | 485 | 100 | 81 | 80 | 3905 |
-| last180d | 2026-06-02 | 27 | 680 | 104 | 230 | 98 | 5958 |
-| 360d | 2025-12-04 | 52 | 1305 | 105 | 456 | 101 | 8059 |
-| last720d | 2024-12-09 | 77 | 2524 | 105 | 722 | 109 | 7942 |
+| 30d | 2026-10-31 | 3 | 278 | 78 | 33 | 47 | 1988 |
+| last60d | 2026-10-01 | 6 | 404 | 94 | 56 | 72 | 3158 |
+| 90d | 2026-09-01 | 7 | 502 | 99 | 80 | 83 | 3939 |
+| last180d | 2026-06-03 | 27 | 692 | 103 | 228 | 102 | 5992 |
+| 360d | 2025-12-05 | 52 | 1323 | 104 | 456 | 105 | 8093 |
+| last720d | 2024-12-10 | 77 | 2539 | 104 | 721 | 113 | 7956 |
 
 ## Release assets
 
@@ -68,6 +68,8 @@ Total: **2,348,835** lines of code across **9321** files in the top 5 languages.
 | [local-ai-v5.1.0-linux-amd64](https://github.com/mudler/LocalAI/releases/download/v5.1.0/local-ai-v5.1.0-linux-amd64) | 202.1 MiB | `native/linux/x64` |
 | [local-ai-v5.1.0-linux-arm64](https://github.com/mudler/LocalAI/releases/download/v5.1.0/local-ai-v5.1.0-linux-arm64) | 188.4 MiB | `native/linux/arm64` |
 | [local-ai-v5.1.0-windows-amd64.exe](https://github.com/mudler/LocalAI/releases/download/v5.1.0/local-ai-v5.1.0-windows-amd64.exe) | 206.2 MiB | `native/win/x64` |
+| [LocalAI-Android-dev-debug-key.apk](https://github.com/mudler/LocalAI/releases/download/v5.1.0/LocalAI-Android-dev-debug-key.apk) | 30.0 MiB | `other` |
+| [LocalAI-Android-dev-debug-key.apk.sha256](https://github.com/mudler/LocalAI/releases/download/v5.1.0/LocalAI-Android-dev-debug-key.apk.sha256) | 100 B | `other` |
 | [LocalAI-Launcher-5.1.0-arm64-mac.zip](https://github.com/mudler/LocalAI/releases/download/v5.1.0/LocalAI-Launcher-5.1.0-arm64-mac.zip) | 111.3 MiB | `other` |
 | [LocalAI-Launcher-5.1.0-arm64-mac.zip.blockmap](https://github.com/mudler/LocalAI/releases/download/v5.1.0/LocalAI-Launcher-5.1.0-arm64-mac.zip.blockmap) | 119.4 KiB | `other` |
 | [LocalAI-Launcher-5.1.0-arm64-mac.zip.sha256](https://github.com/mudler/LocalAI/releases/download/v5.1.0/LocalAI-Launcher-5.1.0-arm64-mac.zip.sha256) | 103 B | `other` |
@@ -94,4 +96,4 @@ Install metadata for LocalAI lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T07:44:04Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T08:55:29Z._

@@ -14,15 +14,15 @@ x install LocalAI
 
 ## 代码洞察
 
-合计: **2,348,835** 行代码（覆盖前 5 种语言、共 **9321** 个文件）。
+合计: **2,350,674** 行代码（覆盖前 5 种语言、共 **9322** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 1,303,610 | 144,051 | 112,166 | 6263 |
-| Yaml | 324,947 | 1,650 | 1,679 | 183 |
-| Json | 308,779 | 0 | 2 | 717 |
-| JavaScript | 157,038 | 19,323 | 16,628 | 1444 |
-| Jsx | 95,019 | 10,079 | 5,937 | 714 |
+| Go | 1,303,642 | 144,053 | 112,168 | 6263 |
+| Yaml | 326,211 | 1,650 | 1,679 | 183 |
+| Json | 308,826 | 0 | 2 | 717 |
+| JavaScript | 157,293 | 19,332 | 16,639 | 1445 |
+| Jsx | 95,180 | 10,086 | 5,944 | 714 |
 
 ## 源代码
 
@@ -33,27 +33,27 @@ x install LocalAI
 ## 发布
 
 - **最新版本**: `v5.1.0` (2026-11-29)
-- **最近提交**: 2026-11-28
-- **Release 含资产**: 25 个
+- **最近提交**: 2026-11-30
+- **Release 含资产**: 27 个
 
 ## 流行度
 
-- **Star**: 50,607 · **Fork**: 4,658 · **开放 issue**: 1,724 · **贡献者**: 294
+- **Star**: 50,624 · **Fork**: 4,664 · **开放 issue**: 1,728 · **贡献者**: 294
 
 ## 累计统计
 
-- **发布数**: 143 · **已合并 PR**: 4707 · **开放 PR**: 105 · **已关闭 issue**: 1603 · **开放 issue**: 121 · **提交数**: 11115
+- **发布数**: 143 · **已合并 PR**: 4726 · **开放 PR**: 104 · **已关闭 issue**: 1603 · **开放 issue**: 125 · **提交数**: 11134
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 3 | 260 | 82 | 34 | 44 | 1954 |
-| last60d | 2026-09-30 | 6 | 391 | 95 | 56 | 68 | 3124 |
-| 90d | 2026-08-31 | 7 | 485 | 100 | 81 | 80 | 3905 |
-| last180d | 2026-06-02 | 27 | 680 | 104 | 230 | 98 | 5958 |
-| 360d | 2025-12-04 | 52 | 1305 | 105 | 456 | 101 | 8059 |
-| last720d | 2024-12-09 | 77 | 2524 | 105 | 722 | 109 | 7942 |
+| 30d | 2026-10-31 | 3 | 278 | 78 | 33 | 47 | 1988 |
+| last60d | 2026-10-01 | 6 | 404 | 94 | 56 | 72 | 3158 |
+| 90d | 2026-09-01 | 7 | 502 | 99 | 80 | 83 | 3939 |
+| last180d | 2026-06-03 | 27 | 692 | 103 | 228 | 102 | 5992 |
+| 360d | 2025-12-05 | 52 | 1323 | 104 | 456 | 105 | 8093 |
+| last720d | 2024-12-10 | 77 | 2539 | 104 | 721 | 113 | 7956 |
 
 ## Release 资产
 
@@ -68,6 +68,8 @@ x install LocalAI
 | [local-ai-v5.1.0-linux-amd64](https://github.com/mudler/LocalAI/releases/download/v5.1.0/local-ai-v5.1.0-linux-amd64) | 202.1 MiB | `native/linux/x64` |
 | [local-ai-v5.1.0-linux-arm64](https://github.com/mudler/LocalAI/releases/download/v5.1.0/local-ai-v5.1.0-linux-arm64) | 188.4 MiB | `native/linux/arm64` |
 | [local-ai-v5.1.0-windows-amd64.exe](https://github.com/mudler/LocalAI/releases/download/v5.1.0/local-ai-v5.1.0-windows-amd64.exe) | 206.2 MiB | `native/win/x64` |
+| [LocalAI-Android-dev-debug-key.apk](https://github.com/mudler/LocalAI/releases/download/v5.1.0/LocalAI-Android-dev-debug-key.apk) | 30.0 MiB | `other` |
+| [LocalAI-Android-dev-debug-key.apk.sha256](https://github.com/mudler/LocalAI/releases/download/v5.1.0/LocalAI-Android-dev-debug-key.apk.sha256) | 100 B | `other` |
 | [LocalAI-Launcher-5.1.0-arm64-mac.zip](https://github.com/mudler/LocalAI/releases/download/v5.1.0/LocalAI-Launcher-5.1.0-arm64-mac.zip) | 111.3 MiB | `other` |
 | [LocalAI-Launcher-5.1.0-arm64-mac.zip.blockmap](https://github.com/mudler/LocalAI/releases/download/v5.1.0/LocalAI-Launcher-5.1.0-arm64-mac.zip.blockmap) | 119.4 KiB | `other` |
 | [LocalAI-Launcher-5.1.0-arm64-mac.zip.sha256](https://github.com/mudler/LocalAI/releases/download/v5.1.0/LocalAI-Launcher-5.1.0-arm64-mac.zip.sha256) | 103 B | `other` |
@@ -94,4 +96,4 @@ LocalAI 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261129.yml` · 2026-11-29T07:44:05Z._
+_数据快照: `data/card/261130.yml` · 2026-11-30T08:55:30Z._
