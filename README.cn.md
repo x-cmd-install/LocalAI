@@ -14,15 +14,15 @@ x install LocalAI
 
 ## 代码洞察
 
-合计: **2,520,720** 行代码（覆盖前 5 种语言、共 **10125** 个文件）。
+合计: **2,522,070** 行代码（覆盖前 5 种语言、共 **10132** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 1,402,601 | 155,645 | 121,076 | 6854 |
-| Json | 343,802 | 0 | 2 | 749 |
+| Go | 1,403,811 | 155,718 | 121,131 | 6861 |
+| Json | 343,885 | 0 | 2 | 749 |
 | Yaml | 331,767 | 1,657 | 1,703 | 183 |
-| JavaScript | 170,078 | 21,020 | 17,991 | 1564 |
-| Jsx | 100,414 | 10,757 | 6,187 | 775 |
+| JavaScript | 170,126 | 21,022 | 18,000 | 1564 |
+| Jsx | 100,423 | 10,760 | 6,187 | 775 |
 
 ## 源代码
 
@@ -32,60 +32,60 @@ x install LocalAI
 
 ## 发布
 
-- **最新版本**: `v5.1.1` (2026-11-30)
-- **最近提交**: 2026-12-05
+- **最新版本**: `v5.2.0` (2026-12-05)
+- **最近提交**: 2026-12-06
 - **Release 含资产**: 27 个
 
 ## 流行度
 
-- **Star**: 50,699 · **Fork**: 4,673 · **开放 issue**: 1,736 · **贡献者**: 310
+- **Star**: 50,719 · **Fork**: 4,675 · **开放 issue**: 1,740 · **贡献者**: 310
 
 ## 累计统计
 
-- **发布数**: 144 · **已合并 PR**: 4774 · **开放 PR**: 43 · **已关闭 issue**: 1656 · **开放 issue**: 80 · **提交数**: 11683
+- **发布数**: 145 · **已合并 PR**: 4780 · **开放 PR**: 47 · **已关闭 issue**: 1656 · **开放 issue**: 84 · **提交数**: 11691
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 4 | 299 | 36 | 48 | 27 | 2547 |
-| last60d | 2026-10-06 | 6 | 429 | 40 | 83 | 43 | 3733 |
-| 90d | 2026-09-06 | 8 | 533 | 42 | 113 | 49 | 4516 |
-| last180d | 2026-06-08 | 28 | 737 | 42 | 273 | 62 | 6571 |
-| 360d | 2025-12-10 | 53 | 1355 | 43 | 498 | 64 | 8672 |
-| last720d | 2024-12-15 | 77 | 2570 | 43 | 767 | 71 | 8482 |
+| 30d | 2026-11-06 | 5 | 296 | 40 | 47 | 29 | 1931 |
+| last60d | 2026-10-07 | 7 | 433 | 44 | 83 | 45 | 3532 |
+| 90d | 2026-09-07 | 9 | 537 | 46 | 112 | 53 | 4376 |
+| last180d | 2026-06-09 | 29 | 739 | 46 | 272 | 66 | 6427 |
+| 360d | 2025-12-11 | 54 | 1357 | 47 | 498 | 68 | 8623 |
+| last720d | 2024-12-16 | 78 | 2569 | 47 | 767 | 75 | 8484 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [addons-index.yaml](https://github.com/mudler/LocalAI/releases/download/v5.1.1/addons-index.yaml) | 284.4 KiB | `other` |
-| [latest-linux-arm64.yml](https://github.com/mudler/LocalAI/releases/download/v5.1.1/latest-linux-arm64.yml) | 384 B | `native/linux/arm64` |
-| [latest-linux.yml](https://github.com/mudler/LocalAI/releases/download/v5.1.1/latest-linux.yml) | 386 B | `other` |
-| [latest-mac.yml](https://github.com/mudler/LocalAI/releases/download/v5.1.1/latest-mac.yml) | 511 B | `other` |
-| [latest.yml](https://github.com/mudler/LocalAI/releases/download/v5.1.1/latest.yml) | 357 B | `other` |
-| [local-ai-v5.1.1-darwin-arm64](https://github.com/mudler/LocalAI/releases/download/v5.1.1/local-ai-v5.1.1-darwin-arm64) | 195.6 MiB | `native/darwin/arm64` |
-| [local-ai-v5.1.1-linux-amd64](https://github.com/mudler/LocalAI/releases/download/v5.1.1/local-ai-v5.1.1-linux-amd64) | 202.2 MiB | `native/linux/x64` |
-| [local-ai-v5.1.1-linux-arm64](https://github.com/mudler/LocalAI/releases/download/v5.1.1/local-ai-v5.1.1-linux-arm64) | 188.4 MiB | `native/linux/arm64` |
-| [local-ai-v5.1.1-windows-amd64.exe](https://github.com/mudler/LocalAI/releases/download/v5.1.1/local-ai-v5.1.1-windows-amd64.exe) | 206.2 MiB | `native/win/x64` |
-| [LocalAI-Android-experimental-debug-key.apk](https://github.com/mudler/LocalAI/releases/download/v5.1.1/LocalAI-Android-experimental-debug-key.apk) | 30.0 MiB | `other` |
-| [LocalAI-Android-experimental-debug-key.apk.sha256](https://github.com/mudler/LocalAI/releases/download/v5.1.1/LocalAI-Android-experimental-debug-key.apk.sha256) | 109 B | `other` |
-| [LocalAI-Launcher-5.1.1-arm64-mac.zip](https://github.com/mudler/LocalAI/releases/download/v5.1.1/LocalAI-Launcher-5.1.1-arm64-mac.zip) | 111.3 MiB | `other` |
-| [LocalAI-Launcher-5.1.1-arm64-mac.zip.blockmap](https://github.com/mudler/LocalAI/releases/download/v5.1.1/LocalAI-Launcher-5.1.1-arm64-mac.zip.blockmap) | 119.5 KiB | `other` |
-| [LocalAI-Launcher-5.1.1-arm64-mac.zip.sha256](https://github.com/mudler/LocalAI/releases/download/v5.1.1/LocalAI-Launcher-5.1.1-arm64-mac.zip.sha256) | 103 B | `other` |
-| [LocalAI-Launcher-arm64.AppImage](https://github.com/mudler/LocalAI/releases/download/v5.1.1/LocalAI-Launcher-arm64.AppImage) | 113.2 MiB | `other` |
-| [LocalAI-Launcher-arm64.AppImage.sha256](https://github.com/mudler/LocalAI/releases/download/v5.1.1/LocalAI-Launcher-arm64.AppImage.sha256) | 98 B | `other` |
-| [LocalAI-Launcher-Setup-x64.exe](https://github.com/mudler/LocalAI/releases/download/v5.1.1/LocalAI-Launcher-Setup-x64.exe) | 116.3 MiB | `other` |
-| [LocalAI-Launcher-Setup-x64.exe.blockmap](https://github.com/mudler/LocalAI/releases/download/v5.1.1/LocalAI-Launcher-Setup-x64.exe.blockmap) | 124.9 KiB | `other` |
-| [LocalAI-Launcher-Setup-x64.exe.sha256](https://github.com/mudler/LocalAI/releases/download/v5.1.1/LocalAI-Launcher-Setup-x64.exe.sha256) | 97 B | `other` |
-| [LocalAI-Launcher-win-x64.zip](https://github.com/mudler/LocalAI/releases/download/v5.1.1/LocalAI-Launcher-win-x64.zip) | 146.9 MiB | `other` |
-| [LocalAI-Launcher-win-x64.zip.sha256](https://github.com/mudler/LocalAI/releases/download/v5.1.1/LocalAI-Launcher-win-x64.zip.sha256) | 95 B | `other` |
-| [LocalAI-Launcher-x86_64.AppImage](https://github.com/mudler/LocalAI/releases/download/v5.1.1/LocalAI-Launcher-x86_64.AppImage) | 131.2 MiB | `other` |
-| [LocalAI-Launcher-x86_64.AppImage.sha256](https://github.com/mudler/LocalAI/releases/download/v5.1.1/LocalAI-Launcher-x86_64.AppImage.sha256) | 99 B | `other` |
-| [LocalAI-v5.1.1-checksums.txt](https://github.com/mudler/LocalAI/releases/download/v5.1.1/LocalAI-v5.1.1-checksums.txt) | 478 B | `other` |
-| [LocalAI-v5.1.1-source.tar.gz](https://github.com/mudler/LocalAI/releases/download/v5.1.1/LocalAI-v5.1.1-source.tar.gz) | 66.5 MiB | `native/unknown` |
-| [LocalAI.dmg](https://github.com/mudler/LocalAI/releases/download/v5.1.1/LocalAI.dmg) | 115.2 MiB | `other` |
-| [LocalAI.dmg.sha256](https://github.com/mudler/LocalAI/releases/download/v5.1.1/LocalAI.dmg.sha256) | 78 B | `other` |
+| [addons-index.yaml](https://github.com/mudler/LocalAI/releases/download/v5.2.0/addons-index.yaml) | 287.6 KiB | `other` |
+| [latest-linux-arm64.yml](https://github.com/mudler/LocalAI/releases/download/v5.2.0/latest-linux-arm64.yml) | 384 B | `native/linux/arm64` |
+| [latest-linux.yml](https://github.com/mudler/LocalAI/releases/download/v5.2.0/latest-linux.yml) | 386 B | `other` |
+| [latest-mac.yml](https://github.com/mudler/LocalAI/releases/download/v5.2.0/latest-mac.yml) | 511 B | `other` |
+| [latest.yml](https://github.com/mudler/LocalAI/releases/download/v5.2.0/latest.yml) | 357 B | `other` |
+| [local-ai-v5.2.0-darwin-arm64](https://github.com/mudler/LocalAI/releases/download/v5.2.0/local-ai-v5.2.0-darwin-arm64) | 202.4 MiB | `native/darwin/arm64` |
+| [local-ai-v5.2.0-linux-amd64](https://github.com/mudler/LocalAI/releases/download/v5.2.0/local-ai-v5.2.0-linux-amd64) | 209.5 MiB | `native/linux/x64` |
+| [local-ai-v5.2.0-linux-arm64](https://github.com/mudler/LocalAI/releases/download/v5.2.0/local-ai-v5.2.0-linux-arm64) | 195.1 MiB | `native/linux/arm64` |
+| [local-ai-v5.2.0-windows-amd64.exe](https://github.com/mudler/LocalAI/releases/download/v5.2.0/local-ai-v5.2.0-windows-amd64.exe) | 213.6 MiB | `native/win/x64` |
+| [LocalAI-Android-experimental-debug-key.apk](https://github.com/mudler/LocalAI/releases/download/v5.2.0/LocalAI-Android-experimental-debug-key.apk) | 30.3 MiB | `other` |
+| [LocalAI-Android-experimental-debug-key.apk.sha256](https://github.com/mudler/LocalAI/releases/download/v5.2.0/LocalAI-Android-experimental-debug-key.apk.sha256) | 109 B | `other` |
+| [LocalAI-Launcher-5.2.0-arm64-mac.zip](https://github.com/mudler/LocalAI/releases/download/v5.2.0/LocalAI-Launcher-5.2.0-arm64-mac.zip) | 111.4 MiB | `other` |
+| [LocalAI-Launcher-5.2.0-arm64-mac.zip.blockmap](https://github.com/mudler/LocalAI/releases/download/v5.2.0/LocalAI-Launcher-5.2.0-arm64-mac.zip.blockmap) | 119.6 KiB | `other` |
+| [LocalAI-Launcher-5.2.0-arm64-mac.zip.sha256](https://github.com/mudler/LocalAI/releases/download/v5.2.0/LocalAI-Launcher-5.2.0-arm64-mac.zip.sha256) | 103 B | `other` |
+| [LocalAI-Launcher-arm64.AppImage](https://github.com/mudler/LocalAI/releases/download/v5.2.0/LocalAI-Launcher-arm64.AppImage) | 113.2 MiB | `other` |
+| [LocalAI-Launcher-arm64.AppImage.sha256](https://github.com/mudler/LocalAI/releases/download/v5.2.0/LocalAI-Launcher-arm64.AppImage.sha256) | 98 B | `other` |
+| [LocalAI-Launcher-Setup-x64.exe](https://github.com/mudler/LocalAI/releases/download/v5.2.0/LocalAI-Launcher-Setup-x64.exe) | 116.3 MiB | `other` |
+| [LocalAI-Launcher-Setup-x64.exe.blockmap](https://github.com/mudler/LocalAI/releases/download/v5.2.0/LocalAI-Launcher-Setup-x64.exe.blockmap) | 125.0 KiB | `other` |
+| [LocalAI-Launcher-Setup-x64.exe.sha256](https://github.com/mudler/LocalAI/releases/download/v5.2.0/LocalAI-Launcher-Setup-x64.exe.sha256) | 97 B | `other` |
+| [LocalAI-Launcher-win-x64.zip](https://github.com/mudler/LocalAI/releases/download/v5.2.0/LocalAI-Launcher-win-x64.zip) | 146.9 MiB | `other` |
+| [LocalAI-Launcher-win-x64.zip.sha256](https://github.com/mudler/LocalAI/releases/download/v5.2.0/LocalAI-Launcher-win-x64.zip.sha256) | 95 B | `other` |
+| [LocalAI-Launcher-x86_64.AppImage](https://github.com/mudler/LocalAI/releases/download/v5.2.0/LocalAI-Launcher-x86_64.AppImage) | 131.2 MiB | `other` |
+| [LocalAI-Launcher-x86_64.AppImage.sha256](https://github.com/mudler/LocalAI/releases/download/v5.2.0/LocalAI-Launcher-x86_64.AppImage.sha256) | 99 B | `other` |
+| [LocalAI-v5.2.0-checksums.txt](https://github.com/mudler/LocalAI/releases/download/v5.2.0/LocalAI-v5.2.0-checksums.txt) | 478 B | `other` |
+| [LocalAI-v5.2.0-source.tar.gz](https://github.com/mudler/LocalAI/releases/download/v5.2.0/LocalAI-v5.2.0-source.tar.gz) | 68.8 MiB | `native/unknown` |
+| [LocalAI.dmg](https://github.com/mudler/LocalAI/releases/download/v5.2.0/LocalAI.dmg) | 115.3 MiB | `other` |
+| [LocalAI.dmg.sha256](https://github.com/mudler/LocalAI/releases/download/v5.2.0/LocalAI.dmg.sha256) | 78 B | `other` |
 
 ## 改进这些数据
 
@@ -96,4 +96,4 @@ LocalAI 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261205.yml` · 2026-12-05T08:06:47Z._
+_数据快照: `data/card/261206.yml` · 2026-12-06T07:49:20Z._
