@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 315099,
       "digest": "sha256:ee881a4a938eacb46a10e7f48316b1ae0aa9cd0ef3ee05f7dc99f9162718d982",
-      "download_count": 4365,
+      "download_count": 11066,
       "created_at": "2026-12-19T03:46:08Z",
       "updated_at": "2026-12-19T03:46:08Z",
       "browser_download_url": "https://github.com/mudler/LocalAI/releases/download/v5.3.0/addons-index.yaml"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 384,
       "digest": "sha256:e86e6baf5b32738da9273969f2aff0defb792bda581bae548284286d9f5c594e",
-      "download_count": 17,
+      "download_count": 24,
       "created_at": "2026-12-19T01:53:37Z",
       "updated_at": "2026-12-19T01:53:37Z",
       "browser_download_url": "https://github.com/mudler/LocalAI/releases/download/v5.3.0/latest-linux-arm64.yml"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 386,
       "digest": "sha256:fa1cf831639bce59fc9ef67b5640d061870ffbb15e5f30f5b47f803c2b0b53e3",
-      "download_count": 155,
+      "download_count": 294,
       "created_at": "2026-12-19T01:53:37Z",
       "updated_at": "2026-12-19T01:53:37Z",
       "browser_download_url": "https://github.com/mudler/LocalAI/releases/download/v5.3.0/latest-linux.yml"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 511,
       "digest": "sha256:46fecec31a122e8a13aa3d6fb09bb18a1372d31d8d942d717d7504a5b01c2c97",
-      "download_count": 99,
+      "download_count": 194,
       "created_at": "2026-12-19T01:53:37Z",
       "updated_at": "2026-12-19T01:53:37Z",
       "browser_download_url": "https://github.com/mudler/LocalAI/releases/download/v5.3.0/latest-mac.yml"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 357,
       "digest": "sha256:a0a07d1d66b4b75c08eca6846c9c6d6f491b25fad25e78a9f3b2cc8b04d73c68",
-      "download_count": 486,
+      "download_count": 968,
       "created_at": "2026-12-19T01:53:37Z",
       "updated_at": "2026-12-19T01:53:38Z",
       "browser_download_url": "https://github.com/mudler/LocalAI/releases/download/v5.3.0/latest.yml"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 220545842,
       "digest": "sha256:ec97c36e04170a04b3ea91f8e949479fa9e78494fc792014f8bb2aad0b9e2a78",
-      "download_count": 84,
+      "download_count": 152,
       "created_at": "2026-12-18T23:57:49Z",
       "updated_at": "2026-12-18T23:57:57Z",
       "browser_download_url": "https://github.com/mudler/LocalAI/releases/download/v5.3.0/local-ai-v5.3.0-darwin-arm64"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 228651170,
       "digest": "sha256:54a76ad9feed2b8c3fd699647107062f9c0b5abaf7de607a7d40548f5b8d7bf6",
-      "download_count": 281,
+      "download_count": 474,
       "created_at": "2026-12-18T23:57:49Z",
       "updated_at": "2026-12-18T23:57:57Z",
       "browser_download_url": "https://github.com/mudler/LocalAI/releases/download/v5.3.0/local-ai-v5.3.0-linux-amd64"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 212598946,
       "digest": "sha256:5931d4d730a8adbe82dba088a15424a6552bb6b5401136b024838bd8008e900a",
-      "download_count": 27,
+      "download_count": 44,
       "created_at": "2026-12-18T23:57:50Z",
       "updated_at": "2026-12-18T23:57:58Z",
       "browser_download_url": "https://github.com/mudler/LocalAI/releases/download/v5.3.0/local-ai-v5.3.0-linux-arm64"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 233060864,
       "digest": "sha256:3492d92b997dca60fd05d41a2064dca376997622be3820fb9515af862efed8e4",
-      "download_count": 449,
+      "download_count": 842,
       "created_at": "2026-12-18T23:57:49Z",
       "updated_at": "2026-12-18T23:57:57Z",
       "browser_download_url": "https://github.com/mudler/LocalAI/releases/download/v5.3.0/local-ai-v5.3.0-windows-amd64.exe"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 31810444,
       "digest": "sha256:7d29ca0e620321bd26ef7d3f7bfe0e5a4bb23c074e4e7ecb9f7f6c9795dab83f",
-      "download_count": 295,
+      "download_count": 829,
       "created_at": "2026-12-19T01:00:14Z",
       "updated_at": "2026-12-19T01:00:16Z",
       "browser_download_url": "https://github.com/mudler/LocalAI/releases/download/v5.3.0/LocalAI-Android-experimental-debug-key.apk"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 109,
       "digest": "sha256:1024deb82cb197a5cbbadb8a9fa4318684808b8852ada24ce3e23cc8e8d4b7fc",
-      "download_count": 40,
+      "download_count": 69,
       "created_at": "2026-12-19T01:00:17Z",
       "updated_at": "2026-12-19T01:00:17Z",
       "browser_download_url": "https://github.com/mudler/LocalAI/releases/download/v5.3.0/LocalAI-Android-experimental-debug-key.apk.sha256"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 116791560,
       "digest": "sha256:8012873424f7049e749a8a3ffcf56a517f6d153c694e22b91ce37748b26a3a12",
-      "download_count": 9,
+      "download_count": 13,
       "created_at": "2026-12-19T01:53:25Z",
       "updated_at": "2026-12-19T01:53:30Z",
       "browser_download_url": "https://github.com/mudler/LocalAI/releases/download/v5.3.0/LocalAI-Launcher-5.3.0-arm64-mac.zip"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 122406,
       "digest": "sha256:690554c47d94fd3f845b9f3165b32201c2548b11dd4ad8c7f23f7489e14518e5",
-      "download_count": 9,
+      "download_count": 12,
       "created_at": "2026-12-19T01:53:25Z",
       "updated_at": "2026-12-19T01:53:26Z",
       "browser_download_url": "https://github.com/mudler/LocalAI/releases/download/v5.3.0/LocalAI-Launcher-5.3.0-arm64-mac.zip.blockmap"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 103,
       "digest": "sha256:dda66c2d9cae2f56ac893ee852b1bb827dc3f822796af91f21ce9ca48749f9c0",
-      "download_count": 37,
+      "download_count": 66,
       "created_at": "2026-12-19T01:53:25Z",
       "updated_at": "2026-12-19T01:53:25Z",
       "browser_download_url": "https://github.com/mudler/LocalAI/releases/download/v5.3.0/LocalAI-Launcher-5.3.0-arm64-mac.zip.sha256"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 118748265,
       "digest": "sha256:8846829aacdf38cd9395cb40eda8afefec1941b3d087a792dfdce7dadc6a79be",
-      "download_count": 43,
+      "download_count": 72,
       "created_at": "2026-12-19T01:53:26Z",
       "updated_at": "2026-12-19T01:53:30Z",
       "browser_download_url": "https://github.com/mudler/LocalAI/releases/download/v5.3.0/LocalAI-Launcher-arm64.AppImage"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 98,
       "digest": "sha256:92d3962fede2b8bdd0e1100e16c41ddd28fd55d4462e7e13e41787f5e80c1a6c",
-      "download_count": 37,
+      "download_count": 66,
       "created_at": "2026-12-19T01:53:26Z",
       "updated_at": "2026-12-19T01:53:26Z",
       "browser_download_url": "https://github.com/mudler/LocalAI/releases/download/v5.3.0/LocalAI-Launcher-arm64.AppImage.sha256"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 121985115,
       "digest": "sha256:448187d1795c47a31ad32c3d1d71b359b535fa0ed444f9f6fc89e9c869d9a74e",
-      "download_count": 410,
+      "download_count": 775,
       "created_at": "2026-12-19T01:53:25Z",
       "updated_at": "2026-12-19T01:53:31Z",
       "browser_download_url": "https://github.com/mudler/LocalAI/releases/download/v5.3.0/LocalAI-Launcher-Setup-x64.exe"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 128165,
       "digest": "sha256:d1e8089e6cbf42f76b62679b54fee6076296fa285504778bd484d6fe75aba51d",
-      "download_count": 10,
+      "download_count": 15,
       "created_at": "2026-12-19T01:53:25Z",
       "updated_at": "2026-12-19T01:53:26Z",
       "browser_download_url": "https://github.com/mudler/LocalAI/releases/download/v5.3.0/LocalAI-Launcher-Setup-x64.exe.blockmap"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 97,
       "digest": "sha256:e6ad71ea8c750f4993b23b8a28f0f1fd62bf6f110d1cdbb4a46563779bcbf61b",
-      "download_count": 38,
+      "download_count": 69,
       "created_at": "2026-12-19T01:53:26Z",
       "updated_at": "2026-12-19T01:53:26Z",
       "browser_download_url": "https://github.com/mudler/LocalAI/releases/download/v5.3.0/LocalAI-Launcher-Setup-x64.exe.sha256"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 154088327,
       "digest": "sha256:1db959eafd6f4b05cf631aa06094a386109ca5a09d0a7b0c680650db45b8f711",
-      "download_count": 25,
+      "download_count": 40,
       "created_at": "2026-12-19T01:53:27Z",
       "updated_at": "2026-12-19T01:53:32Z",
       "browser_download_url": "https://github.com/mudler/LocalAI/releases/download/v5.3.0/LocalAI-Launcher-win-x64.zip"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 95,
       "digest": "sha256:b410cb9c58e3f2fd4671e5a73b7d0b0f001d9bf2dfe9e75e0fa228403cdd8982",
-      "download_count": 37,
+      "download_count": 67,
       "created_at": "2026-12-19T01:53:27Z",
       "updated_at": "2026-12-19T01:53:27Z",
       "browser_download_url": "https://github.com/mudler/LocalAI/releases/download/v5.3.0/LocalAI-Launcher-win-x64.zip.sha256"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 137627131,
       "digest": "sha256:21fa26cdfb145224a119403d6ff07be0a1cfe0cbabcebfe67e48442a8d9a2c88",
-      "download_count": 163,
+      "download_count": 275,
       "created_at": "2026-12-19T01:53:27Z",
       "updated_at": "2026-12-19T01:53:32Z",
       "browser_download_url": "https://github.com/mudler/LocalAI/releases/download/v5.3.0/LocalAI-Launcher-x86_64.AppImage"
@@ -859,7 +859,7 @@
       "state": "uploaded",
       "size": 99,
       "digest": "sha256:38bc30d1206d8b4b66a52b1ef10774eb8e7588f01ccad7228fd0e9253ccb2464",
-      "download_count": 40,
+      "download_count": 70,
       "created_at": "2026-12-19T01:53:30Z",
       "updated_at": "2026-12-19T01:53:31Z",
       "browser_download_url": "https://github.com/mudler/LocalAI/releases/download/v5.3.0/LocalAI-Launcher-x86_64.AppImage.sha256"
@@ -895,7 +895,7 @@
       "state": "uploaded",
       "size": 478,
       "digest": "sha256:60c83f28d51de8bb244231a54c4093df51039bb83d821965abccee19e637b61f",
-      "download_count": 638,
+      "download_count": 1199,
       "created_at": "2026-12-18T23:57:58Z",
       "updated_at": "2026-12-18T23:57:58Z",
       "browser_download_url": "https://github.com/mudler/LocalAI/releases/download/v5.3.0/LocalAI-v5.3.0-checksums.txt"
@@ -931,7 +931,7 @@
       "state": "uploaded",
       "size": 74807888,
       "digest": "sha256:37cd9083eb18126773ded62830f90704b37612f98498db16f7648b808f781f16",
-      "download_count": 55,
+      "download_count": 81,
       "created_at": "2026-12-18T23:57:57Z",
       "updated_at": "2026-12-18T23:58:00Z",
       "browser_download_url": "https://github.com/mudler/LocalAI/releases/download/v5.3.0/LocalAI-v5.3.0-source.tar.gz"
@@ -967,7 +967,7 @@
       "state": "uploaded",
       "size": 120863221,
       "digest": "sha256:d95200fe06ca400499e5c4f13214561f103d0ca4d2c20e89e5553ced2ee3f414",
-      "download_count": 83,
+      "download_count": 182,
       "created_at": "2026-12-19T01:53:31Z",
       "updated_at": "2026-12-19T01:53:36Z",
       "browser_download_url": "https://github.com/mudler/LocalAI/releases/download/v5.3.0/LocalAI.dmg"
@@ -1003,7 +1003,7 @@
       "state": "uploaded",
       "size": 78,
       "digest": "sha256:b0b139a9031725c6a8c325bd6fbb4aa5e8b21c17da8d2f428c86385423cfcc3c",
-      "download_count": 37,
+      "download_count": 66,
       "created_at": "2026-12-19T01:53:31Z",
       "updated_at": "2026-12-19T01:53:31Z",
       "browser_download_url": "https://github.com/mudler/LocalAI/releases/download/v5.3.0/LocalAI.dmg.sha256"
@@ -1015,8 +1015,8 @@
   "discussion_url": "https://github.com/mudler/LocalAI/discussions/14015",
   "reactions": {
     "url": "https://api.github.com/repos/mudler/LocalAI/releases/488601658/reactions",
-    "total_count": 1,
-    "+1": 0,
+    "total_count": 2,
+    "+1": 1,
     "-1": 0,
     "laugh": 0,
     "hooray": 1,
