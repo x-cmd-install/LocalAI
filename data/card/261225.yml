@@ -1,0 +1,278 @@
+about:
+  description: "LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required."
+  license: MIT
+  homepage: https://localai.io
+  head: 3c99b21
+  archived: false
+  latestVersion: "dev-master"
+  latestRelease: "v5.3.1"
+  latestPrerelease: "dev-master"
+  collectedAt: 2026-12-25T06:23:50Z
+timeline:
+  created: 2023-03-18
+  lastCommit: 2026-12-25
+  lastVersion: 2026-12-15
+  lastRelease: 2026-12-23
+  lastPrerelease: 2026-12-15
+popularity:
+  star: 51134
+  watcher: 305
+  fork: 4740
+  release: 148
+  contributor: 337
+  pullRequest: 7695
+  issue: 1825
+language:
+  Go: 64235568
+  JavaScript: 15171288
+  TypeScript: 2140882
+  C++: 2044272
+  CSS: 1764514
+  Python: 1304192
+  Shell: 1030904
+  Makefile: 377375
+  Kotlin: 367610
+  HTML: 226808
+  CMake: 73997
+  Cuda: 45093
+  Dockerfile: 43019
+  C: 40893
+  PowerShell: 35436
+  Rust: 31218
+  Go Template: 12986
+  Nix: 6309
+  BitBake: 2135
+totalBytes: 88954499
+recent:
+  last30d:
+    since: 2026-11-25
+    release: 6
+    mergedPR: 251
+    openPR: 89
+    closedIssue: 34
+    openIssue: 77
+    commit: 2293
+  last60d:
+    since: 2026-10-26
+    release: 8
+    mergedPR: 571
+    openPR: 91
+    closedIssue: 84
+    openIssue: 98
+    commit: 4599
+  last90d:
+    since: 2026-09-26
+    release: 11
+    mergedPR: 938
+    openPR: 105
+    closedIssue: 118
+    openIssue: 111
+    commit: 5381
+  last180d:
+    since: 2026-06-28
+    release: 22
+    mergedPR: 1550
+    openPR: 112
+    closedIssue: 268
+    openIssue: 124
+    commit: 7498
+  last360d:
+    since: 2025-12-30
+    release: 56
+    mergedPR: 2142
+    openPR: 112
+    closedIssue: 515
+    openIssue: 126
+    commit: 9952
+  last720d:
+    since: 2025-01-04
+    release: 81
+    mergedPR: 3360
+    openPR: 112
+    closedIssue: 787
+    openIssue: 133
+    commit: 9681
+total:
+  release: 148
+  mergedPR: 5629
+  openPR: 112
+  closedIssue: 1683
+  openIssue: 142
+  commit: 12976
+---
+path: /home/runner/.x-repo/github.com/mudler/LocalAI
+collectedAt: 2026-12-25T06:24:45Z
+loc:
+  Go:
+    code: 1548626
+    comments: 172344
+    blanks: 133690
+    files: 7570
+  Json:
+    code: 415449
+    comments: 0
+    blanks: 2
+    files: 770
+  Yaml:
+    code: 319572
+    comments: 1668
+    blanks: 1374
+    files: 185
+  JavaScript:
+    code: 191024
+    comments: 23656
+    blanks: 20197
+    files: 1768
+  Jsx:
+    code: 111834
+    comments: 11932
+    blanks: 6807
+    files: 880
+  Css:
+    code: 31904
+    comments: 3202
+    blanks: 2493
+    files: 190
+  TypeScript:
+    code: 31903
+    comments: 3820
+    blanks: 3292
+    files: 207
+  Python:
+    code: 27860
+    comments: 1928
+    blanks: 4581
+    files: 156
+  Cpp:
+    code: 25282
+    comments: 5280
+    blanks: 3256
+    files: 96
+  Sh:
+    code: 16030
+    comments: 5849
+    blanks: 2484
+    files: 376
+  CHeader:
+    code: 8521
+    comments: 2939
+    blanks: 1122
+    files: 74
+  Tsx:
+    code: 8035
+    comments: 327
+    blanks: 532
+    files: 41
+  Html:
+    code: 7643
+    comments: 13
+    blanks: 1244
+    files: 102
+  Kotlin:
+    code: 7177
+    comments: 1111
+    blanks: 979
+    files: 75
+  Makefile:
+    code: 5637
+    comments: 1928
+    blanks: 1190
+    files: 84
+  Protobuf:
+    code: 1156
+    comments: 493
+    blanks: 213
+    files: 2
+  CMake:
+    code: 1015
+    comments: 336
+    blanks: 209
+    files: 20
+  Rust:
+    code: 778
+    comments: 25
+    blanks: 133
+    files: 4
+  Cuda:
+    code: 691
+    comments: 83
+    blanks: 87
+    files: 2
+  Dockerfile:
+    code: 564
+    comments: 225
+    blanks: 101
+    files: 8
+  PowerShell:
+    code: 549
+    comments: 187
+    blanks: 79
+    files: 5
+  C:
+    code: 436
+    comments: 27
+    blanks: 49
+    files: 3
+  CppHeader:
+    code: 360
+    comments: 54
+    blanks: 71
+    files: 1
+  Xml:
+    code: 260
+    comments: 49
+    blanks: 15
+    files: 21
+  Bitbake:
+    code: 218
+    comments: 47
+    blanks: 18
+    files: 8
+  Svg:
+    code: 194
+    comments: 1
+    blanks: 0
+    files: 12
+  Toml:
+    code: 169
+    comments: 26
+    blanks: 30
+    files: 5
+  Batch:
+    code: 73
+    comments: 0
+    blanks: 21
+    files: 1
+  Nix:
+    code: 47
+    comments: 118
+    blanks: 8
+    files: 1
+  Prolog:
+    code: 18
+    comments: 0
+    blanks: 3
+    files: 1
+  Autoconf:
+    code: 7
+    comments: 7
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 118317
+    blanks: 49820
+    files: 461
+  Text:
+    code: 0
+    comments: 3391
+    blanks: 176
+    files: 256
+total:
+  code: 2784826
+  comments: 360257
+  blanks: 234941
+  files: 13386
+---
+
+---
