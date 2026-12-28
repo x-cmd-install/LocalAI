@@ -14,15 +14,15 @@ x install LocalAI
 
 ## Code insight
 
-Total: **2,785,278** lines of code across **11263** files in the top 5 languages.
+Total: **2,802,022** lines of code across **11327** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 1,556,086 | 173,399 | 134,427 | 7610 |
-| Json | 420,608 | 0 | 2 | 781 |
-| Yaml | 318,443 | 1,698 | 1,474 | 185 |
-| JavaScript | 193,565 | 24,159 | 20,500 | 1793 |
-| Jsx | 112,353 | 12,059 | 6,826 | 894 |
+| Go | 1,563,460 | 174,366 | 135,144 | 7665 |
+| Json | 422,376 | 0 | 2 | 781 |
+| Yaml | 318,768 | 1,686 | 1,432 | 185 |
+| JavaScript | 194,520 | 24,330 | 20,590 | 1802 |
+| Jsx | 112,617 | 12,097 | 6,835 | 894 |
 
 ## Source
 
@@ -33,27 +33,27 @@ Total: **2,785,278** lines of code across **11263** files in the top 5 languages
 ## Release
 
 - **Latest**: `dev-master` (2026-12-23)
-- **Last commit**: 2026-12-27
+- **Last commit**: 2026-12-28
 - **Assets in release**: 27
 
 ## Popularity
 
-- **Stars**: 51,165 · **Forks**: 4,749 · **Open issues**: 1,863 · **Contributors**: 336
+- **Stars**: 51,188 · **Forks**: 4,754 · **Open issues**: 1,868 · **Contributors**: 336
 
 ## Totals (cumulative)
 
-- **Releases**: 148 · **Merged PRs**: 5637 · **Open PRs**: 145 · **Closed issues**: 1683 · **Open issues**: 180 · **Commits**: 13072
+- **Releases**: 148 · **Merged PRs**: 5641 · **Open PRs**: 150 · **Closed issues**: 1683 · **Open issues**: 185 · **Commits**: 13131
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 6 | 235 | 122 | 32 | 111 | 1642 |
-| last60d | 2026-10-28 | 8 | 568 | 124 | 83 | 136 | 4276 |
-| 90d | 2026-09-28 | 11 | 921 | 135 | 116 | 149 | 5340 |
-| last180d | 2026-06-30 | 22 | 1552 | 145 | 263 | 160 | 7458 |
-| 360d | 2026-01-01 | 56 | 2146 | 145 | 515 | 164 | 9984 |
-| last720d | 2025-01-06 | 81 | 3360 | 145 | 786 | 171 | 9767 |
+| 30d | 2026-11-28 | 6 | 237 | 127 | 31 | 116 | 1703 |
+| last60d | 2026-10-29 | 8 | 559 | 129 | 83 | 141 | 4337 |
+| 90d | 2026-09-29 | 11 | 907 | 140 | 114 | 154 | 5401 |
+| last180d | 2026-07-01 | 21 | 1554 | 150 | 260 | 165 | 7519 |
+| 360d | 2026-01-02 | 56 | 2147 | 150 | 514 | 169 | 10045 |
+| last720d | 2025-01-07 | 81 | 3360 | 150 | 786 | 176 | 9822 |
 
 ## Release assets
 
@@ -96,4 +96,4 @@ Install metadata for LocalAI lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T05:59:53Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T06:56:05Z._
